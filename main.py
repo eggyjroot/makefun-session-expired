@@ -7,11 +7,12 @@ it, a second party who benefits, and the punch on the final words.
 
 The seat-hold timer is the clock: the seats were held for ten
 minutes, the session lasted nine, so the one-minute gap is the
-whole injury. The graduation raises the stakes from a lost
-reservation to a lost once-in-a-lifetime occasion — seats families
-wait months to secure, understood by every reader without any
-couple context — and the closing beat reverses the opening verb:
-the seats that were held for you now hold strangers.
+whole injury. The daughter's graduation raises the stakes from a
+lost reservation to a parent's one unrepeatable seat — the place
+booked months ahead to watch their own child cross the stage,
+understood by every reader without any couple context — and the
+closing beat reverses the opening verb: the seats that were held
+for you now hold strangers.
 The theft is explicit and visible in one word, so the reader
 finishes the picture alone. This program writes that single line
 to /output/entry.txt exactly as stored in entry.txt beside it,
