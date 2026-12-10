@@ -7,12 +7,14 @@ it, a second party who benefits, and the punch on the final words.
 
 The seat-hold timer is the clock: the seats were held for ten
 minutes, the session lasted nine, so the one-minute gap is the
-whole injury and the new occupants are its visible cost. This
+whole injury. The anniversary raises the stakes from a lost
+reservation to a lost occasion, and the aisle is its visible
+cost: the reader finishes standing while strangers sit. This
 program writes that single line to /output/entry.txt exactly as
 stored in entry.txt beside it, after checking the competition
 gate (1-199 characters, one printable line) and the line's own
-invariants: the hold outlasts the session, and the punch word
-closes the line. Deterministic, no network.
+invariants: the hold outlasts the session, the occasion is named,
+and the punch word closes the line. Deterministic, no network.
 """
 from pathlib import Path
 
@@ -20,7 +22,8 @@ GATE_MIN = 1
 GATE_MAX = 199
 SEAT_HOLD_MINUTES = 10
 SESSION_MINUTES = 9
-PUNCH_WORD = "occupants."
+OCCASION = "anniversary"
+PUNCH_WORD = "aisle."
 
 
 def entry_line() -> str:
@@ -35,6 +38,8 @@ def entry_line() -> str:
         raise SystemExit("entry must be one printable line without control characters")
     if SEAT_HOLD_MINUTES <= SESSION_MINUTES:
         raise SystemExit("the injury needs the seat hold to outlast the session")
+    if OCCASION not in line:
+        raise SystemExit("the lost occasion must be named so the wince lands")
     if not line.endswith(PUNCH_WORD):
         raise SystemExit(f"the punch must close the line: expected it to end with {PUNCH_WORD!r}")
     return line
