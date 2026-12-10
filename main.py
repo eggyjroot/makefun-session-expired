@@ -8,13 +8,16 @@ it, a second party who benefits, and the punch on the final words.
 The seat-hold timer is the clock: the seats were held for ten
 minutes, the session lasted nine, so the one-minute gap is the
 whole injury. The anniversary raises the stakes from a lost
-reservation to a lost occasion, and the aisle is its visible
-cost: the reader finishes standing while strangers sit. This
-program writes that single line to /output/entry.txt exactly as
-stored in entry.txt beside it, after checking the competition
-gate (1-199 characters, one printable line) and the line's own
-invariants: the hold outlasts the session, the occasion is named,
-and the punch word closes the line. Deterministic, no network.
+reservation to a lost occasion, and the closing beat reverses the
+opening verb: the seats that were held for you now hold strangers.
+The theft is explicit and visible in one word, so the reader
+finishes the picture alone. This program writes that single line
+to /output/entry.txt exactly as stored in entry.txt beside it,
+after checking the competition gate (1-199 characters, one
+printable line) and the line's own invariants: the hold outlasts
+the session, the occasion is named, the hold verb reverses onto
+the strangers, and the punch word closes the line. Deterministic,
+no network.
 """
 from pathlib import Path
 
@@ -23,7 +26,8 @@ GATE_MAX = 199
 SEAT_HOLD_MINUTES = 10
 SESSION_MINUTES = 9
 OCCASION = "anniversary"
-PUNCH_WORD = "aisle."
+HOLD_VERB = "hold"
+PUNCH_WORD = "strangers."
 
 
 def entry_line() -> str:
@@ -40,6 +44,8 @@ def entry_line() -> str:
         raise SystemExit("the injury needs the seat hold to outlast the session")
     if OCCASION not in line:
         raise SystemExit("the lost occasion must be named so the wince lands")
+    if f"{HOLD_VERB} {PUNCH_WORD}" not in line:
+        raise SystemExit("the hold must reverse: the seats now hold the strangers")
     if not line.endswith(PUNCH_WORD):
         raise SystemExit(f"the punch must close the line: expected it to end with {PUNCH_WORD!r}")
     return line
