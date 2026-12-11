@@ -4,14 +4,15 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/eggyjroot/makefun-session-expired/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/eggyjroot/makefun-session-expired/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-One line that hurts: your seats were held for ten minutes, your
-session lasted nine — log in again and watch your anniversary
-from the aisle.
+One line that hurts: ten years of keeping their last embryo
+frozen came down to one consent-renewal session — she signed,
+his session expired before his name landed, and the clinic
+recorded the only verdict it keeps: perished.
 
 ## Run it
 
 ```sh
-python3 main.py   # writes /output/entry.txt (deterministic, 119 chars)
+python3 main.py   # writes /output/entry.txt (deterministic, 154 chars)
 ```
 
 ---
